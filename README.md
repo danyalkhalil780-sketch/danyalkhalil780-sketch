@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm danyal khalil</h1>
+<h1 align="center">Hi 👋, I'm Muhammad Danyal Khalil</h1>
 <h3 align="center">⚡ Electrical Engineering Student </h3>
 <h3 align="center">💻 Python & Machine Learning Enthusiast  </h3>
 <h3 align="center">📚 Passionate about AI, Data Analysis & Engineering Innovation</h3>
